@@ -23,7 +23,7 @@ const initialState = {
   equipos: [],
   equipoIdCounter: 0,
   currentUserRole: 'Admin',
-  currentUserDepartment: 'todos',
+  currentUserDepartment: 'Ventas',
   checklistTemplates: [],
   templateIdCounter: 3,
   adminGenerales: [],
@@ -37,7 +37,7 @@ function reducer(state, action) {
   switch (action.type) {
     case 'SET_STATE': {
       const todayStr = localDateString();
-      return { ...state, ...action.payload, hoyDate: todayStr, currentUserRole: 'Admin', currentUserDepartment: 'todos', diaSel: new Date().getDate(), loaded: true };
+      return { ...state, ...action.payload, hoyDate: todayStr, currentUserRole: 'Admin', currentUserDepartment: 'Ventas', diaSel: new Date().getDate(), loaded: true };
     }
     case 'SET_HOY_DATE':
       return { ...state, hoyDate: action.payload };

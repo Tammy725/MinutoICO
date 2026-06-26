@@ -23,7 +23,7 @@ export function estadoBase() {
     equipos: [],
     equipoIdCounter: 0,
     currentUserRole: 'Admin',
-    currentUserDepartment: 'todos',
+    currentUserDepartment: 'Ventas',
     checklistTemplates: [
       { id: 0, title: 'Feedback Semanal', department: 'todos', details: '', date: '' },
       { id: 1, title: 'Objetivos Q4', department: 'todos', details: '', date: '' },
