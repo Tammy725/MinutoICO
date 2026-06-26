@@ -22,7 +22,7 @@ export function estadoBase() {
     diaSel: today.getDate(),
     equipos: [],
     equipoIdCounter: 0,
-    currentUserRole: 'Admin',
+    currentUserRole: 'Miembro',
     currentUserDepartment: 'Ventas',
     checklistTemplates: [
       { id: 0, title: 'Feedback Semanal', department: 'todos', details: '', date: '' },
